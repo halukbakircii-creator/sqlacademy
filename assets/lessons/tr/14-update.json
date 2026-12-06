@@ -1,0 +1,9 @@
+{
+  "id": "update",
+  "title": "UPDATE",
+  "chapter": "Veri Değiştirme",
+  "order": 14,
+  "summary": "Mevcut kayıtları güncelle.",
+  "content": "UPDATE, mevcut kayıtların değerlerini değiştirir. DİKKAT: WHERE yazmazsan tablodaki tüm kayıtlar güncellenir. Güncellemeden önce aynı WHERE ile bir SELECT çalıştırıp etkilenecek kayıtları görmek iyi bir alışkanlıktır.",
+  "exampleQuery": "UPDATE Customers\nSET City = 'Istanbul'\nWHERE CustomerID = 1;"
+}

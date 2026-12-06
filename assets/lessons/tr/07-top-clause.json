@@ -1,0 +1,9 @@
+{
+  "id": "top-clause",
+  "title": "TOP",
+  "chapter": "Temeller",
+  "order": 7,
+  "summary": "Dönen kayıt sayısını sınırla.",
+  "content": "SQL Server'da dönen kayıt sayısını sınırlamak için TOP kullanılır (MySQL'deki LIMIT'in karşılığıdır). TOP, SELECT'ten hemen sonra yazılır. PERCENT ile yüzdeye göre de sınırlayabilirsin.",
+  "exampleQuery": "SELECT TOP 5 * FROM Customers;"
+}

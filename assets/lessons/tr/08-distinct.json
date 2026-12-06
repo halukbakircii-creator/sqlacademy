@@ -1,0 +1,9 @@
+{
+  "id": "distinct",
+  "title": "DISTINCT",
+  "chapter": "Temeller",
+  "order": 8,
+  "summary": "Tekrar eden değerleri ele.",
+  "content": "DISTINCT, bir sütundaki tekrar eden değerleri eleyerek yalnızca benzersiz değerleri getirir.",
+  "exampleQuery": "SELECT DISTINCT Country FROM Customers;"
+}

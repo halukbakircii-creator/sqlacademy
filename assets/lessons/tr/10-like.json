@@ -1,0 +1,9 @@
+{
+  "id": "like",
+  "title": "LIKE",
+  "chapter": "Temeller",
+  "order": 10,
+  "summary": "Metinlerde kalıp ara.",
+  "content": "LIKE, metin içinde kalıp aramak için kullanılır. % işareti sıfır veya daha fazla karakteri, _ işareti tek bir karakteri temsil eder.",
+  "exampleQuery": "SELECT * FROM Customers WHERE CustomerName LIKE 'A%';\nSELECT * FROM Customers WHERE City LIKE '_stanbul';"
+}

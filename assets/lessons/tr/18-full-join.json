@@ -1,0 +1,9 @@
+{
+  "id": "full-join",
+  "title": "FULL JOIN",
+  "chapter": "Birleştirme",
+  "order": 18,
+  "summary": "İki tablonun tüm kayıtları.",
+  "content": "FULL OUTER JOIN, her iki tablodaki tüm kayıtları getirir. Eşleşme olmayan taraf NULL ile doldurulur.",
+  "exampleQuery": "SELECT c.CustomerName, o.OrderID\nFROM Customers c\nFULL OUTER JOIN Orders o ON c.CustomerID = o.CustomerID;"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "insert-into",
+  "title": "INSERT INTO",
+  "chapter": "Veri Değiştirme",
+  "order": 13,
+  "summary": "Tabloya yeni kayıt ekle.",
+  "content": "INSERT INTO, tabloya yeni satır ekler. Sütun adlarını açıkça yazmak hem okunabilirlik hem güvenlik açısından önerilir.",
+  "exampleQuery": "INSERT INTO Customers (CustomerName, City, Country)\nVALUES ('Ayşe Yılmaz', 'Ankara', 'Turkey');"
+}

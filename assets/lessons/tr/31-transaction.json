@@ -1,0 +1,9 @@
+{
+  "id": "transaction",
+  "title": "Transaction",
+  "chapter": "İleri Seviye",
+  "order": 31,
+  "summary": "Ya hep ya hiç.",
+  "content": "Transaction, birden fazla işlemi tek bir bütün olarak çalıştırır: ya hepsi uygulanır (COMMIT) ya da hiçbiri (ROLLBACK). Para transferi gibi tutarlılığın şart olduğu işlemlerde kullanılır.",
+  "exampleQuery": "BEGIN TRANSACTION;\n    UPDATE Accounts SET Balance = Balance - 100 WHERE AccountID = 1;\n    UPDATE Accounts SET Balance = Balance + 100 WHERE AccountID = 2;\nCOMMIT;"
+}

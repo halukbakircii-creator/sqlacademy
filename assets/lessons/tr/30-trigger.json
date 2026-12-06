@@ -1,0 +1,9 @@
+{
+  "id": "trigger",
+  "title": "Trigger",
+  "chapter": "İleri Seviye",
+  "order": 30,
+  "summary": "Olay olunca otomatik çalışan kod.",
+  "content": "Trigger, bir tabloda INSERT, UPDATE veya DELETE gerçekleştiğinde otomatik çalışan koddur. Loglama ve otomatik kontrol için kullanılır. Gizli çalıştığı için aşırı kullanımı hata ayıklamayı zorlaştırır.",
+  "exampleQuery": "CREATE TRIGGER trg_Orders_Insert\nON Orders\nAFTER INSERT\nAS\nBEGIN\n    INSERT INTO OrderLog (OrderID, LoggedAt)\n    SELECT OrderID, GETDATE() FROM inserted;\nEND;"
+}

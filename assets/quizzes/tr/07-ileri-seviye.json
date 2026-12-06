@@ -1,0 +1,79 @@
+{
+  "id": "ileri-seviye",
+  "title": "İleri Seviye Quiz'i",
+  "chapter": "İleri Seviye",
+  "questions": [
+    {
+      "id": "ileri-seviye-1",
+      "text": "View (görünüm) nedir?",
+      "options": [
+        "Verinin fiziksel yedeği",
+        "Adlandırılıp saklanan bir SELECT sorgusu",
+        "Bir tür kısıt",
+        "Bir veri tipi"
+      ],
+      "correctIndex": 1,
+      "explanation": "View, saklanan bir sorgudur ve sanal tablo gibi kullanılır."
+    },
+    {
+      "id": "ileri-seviye-2",
+      "text": "Index'in dezavantajı hangisidir?",
+      "options": [
+        "Okuma işlemlerini yavaşlatır",
+        "Sorguları bozar",
+        "Yazma işlemlerini biraz yavaşlatır ve ek yer kaplar",
+        "Verileri siler"
+      ],
+      "correctIndex": 2,
+      "explanation": "Index okumayı hızlandırır ama yazmayı biraz yavaşlatır ve disk alanı kullanır."
+    },
+    {
+      "id": "ileri-seviye-3",
+      "text": "Bir Stored Procedure'ü çalıştırmak için hangisi kullanılır?",
+      "options": [
+        "CALL",
+        "RUN",
+        "START",
+        "EXEC"
+      ],
+      "correctIndex": 3,
+      "explanation": "SQL Server'da prosedürler EXEC (EXECUTE) ile çalıştırılır."
+    },
+    {
+      "id": "ileri-seviye-4",
+      "text": "Transaction içindeki işlemlerin tamamını geri almak için hangisi kullanılır?",
+      "options": [
+        "COMMIT",
+        "ROLLBACK",
+        "SAVE",
+        "UNDO"
+      ],
+      "correctIndex": 1,
+      "explanation": "ROLLBACK işlemleri geri alır, COMMIT kalıcı hale getirir."
+    },
+    {
+      "id": "ileri-seviye-5",
+      "text": "Trigger ne zaman çalışır?",
+      "options": [
+        "Elle çağrıldığında",
+        "Sunucu açıldığında",
+        "Tabloda INSERT, UPDATE veya DELETE olduğunda otomatik olarak",
+        "Her saat başı"
+      ],
+      "correctIndex": 2,
+      "explanation": "Trigger, tablodaki veri değişikliği olaylarına bağlı olarak otomatik çalışır."
+    },
+    {
+      "id": "ileri-seviye-6",
+      "text": "CTE hangi anahtar kelimeyle tanımlanır?",
+      "options": [
+        "WITH",
+        "CTE",
+        "USING",
+        "DEFINE"
+      ],
+      "correctIndex": 0,
+      "explanation": "CTE (Common Table Expression) WITH ... AS (...) şeklinde tanımlanır."
+    }
+  ]
+}

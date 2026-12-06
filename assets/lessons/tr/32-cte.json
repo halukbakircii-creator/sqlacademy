@@ -1,0 +1,9 @@
+{
+  "id": "cte",
+  "title": "CTE (WITH)",
+  "chapter": "İleri Seviye",
+  "order": 32,
+  "summary": "Okunabilir geçici sorgu sonucu.",
+  "content": "CTE (Common Table Expression), karmaşık sorguları daha okunabilir parçalara bölen geçici bir sonuç kümesidir ve WITH ile tanımlanır. Yalnızca hemen ardından gelen sorguda geçerlidir.",
+  "exampleQuery": "WITH TurkiyeMusterileri AS (\n    SELECT * FROM Customers WHERE Country = 'Turkey'\n)\nSELECT City, COUNT(*) AS Sayi\nFROM TurkiyeMusterileri\nGROUP BY City;"
+}

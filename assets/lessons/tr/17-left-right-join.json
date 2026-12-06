@@ -1,0 +1,9 @@
+{
+  "id": "left-right-join",
+  "title": "LEFT ve RIGHT JOIN",
+  "chapter": "Birleştirme",
+  "order": 17,
+  "summary": "Bir tarafın tüm kayıtlarını koru.",
+  "content": "LEFT JOIN, soldaki tablonun tüm kayıtlarını getirir; sağda eşleşme yoksa sütunlar NULL gelir. RIGHT JOIN bunun tersidir. Siparişi olmayan müşterileri bulmak LEFT JOIN'in klasik kullanımıdır.",
+  "exampleQuery": "SELECT c.CustomerName, o.OrderID\nFROM Customers c\nLEFT JOIN Orders o ON c.CustomerID = o.CustomerID\nWHERE o.OrderID IS NULL;"
+}

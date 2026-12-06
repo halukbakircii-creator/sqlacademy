@@ -1,0 +1,9 @@
+{
+  "id": "delete",
+  "title": "DELETE",
+  "chapter": "Veri Değiştirme",
+  "order": 15,
+  "summary": "Kayıtları sil.",
+  "content": "DELETE, tablodan kayıt siler. UPDATE gibi, WHERE olmadan çalıştırılırsa tüm kayıtlar silinir. Tabloyu tamamen boşaltmak istiyorsan TRUNCATE TABLE daha hızlıdır ama geri alınması daha zordur.",
+  "exampleQuery": "DELETE FROM Customers WHERE CustomerID = 1;"
+}

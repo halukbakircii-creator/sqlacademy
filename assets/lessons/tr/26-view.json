@@ -1,0 +1,9 @@
+{
+  "id": "view",
+  "title": "VIEW",
+  "chapter": "İleri Seviye",
+  "order": 26,
+  "summary": "Kayıtlı sanal tablo.",
+  "content": "View, bir SELECT sorgusunun adlandırılıp saklanmasıdır. Karmaşık sorguları sadeleştirir ve kullanıcıya yalnızca belirli sütunları göstermeyi sağlar.",
+  "exampleQuery": "CREATE VIEW vw_TurkiyeMusterileri AS\nSELECT CustomerName, City\nFROM Customers\nWHERE Country = 'Turkey';\nGO\nSELECT * FROM vw_TurkiyeMusterileri;"
+}

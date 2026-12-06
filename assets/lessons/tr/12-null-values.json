@@ -1,0 +1,9 @@
+{
+  "id": "null-values",
+  "title": "NULL Değerleri",
+  "chapter": "Temeller",
+  "order": 12,
+  "summary": "Boş değerlerle çalışmak.",
+  "content": "NULL, bir alanın değeri olmadığını belirtir; sıfır veya boş metin değildir. NULL kontrolü = ile değil, IS NULL ve IS NOT NULL ile yapılır.",
+  "exampleQuery": "SELECT * FROM Customers WHERE Phone IS NULL;\nSELECT * FROM Customers WHERE Phone IS NOT NULL;"
+}

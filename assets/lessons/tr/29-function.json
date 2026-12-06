@@ -1,0 +1,9 @@
+{
+  "id": "function",
+  "title": "User-Defined Function",
+  "chapter": "İleri Seviye",
+  "order": 29,
+  "summary": "Değer döndüren kendi fonksiyonların.",
+  "content": "Fonksiyon, parametre alıp bir değer döndüren ve SELECT içinde kullanılabilen yapıdır. Stored Procedure'den farkı, sorgunun içinde çağrılabilmesidir.",
+  "exampleQuery": "CREATE FUNCTION dbo.TamAd (@Ad NVARCHAR(50), @Soyad NVARCHAR(50))\nRETURNS NVARCHAR(101)\nAS\nBEGIN\n    RETURN @Ad + ' ' + @Soyad;\nEND;\nGO\nSELECT dbo.TamAd('Ayşe', 'Yılmaz');"
+}

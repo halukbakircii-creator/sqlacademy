@@ -1,0 +1,9 @@
+{
+  "id": "index",
+  "title": "INDEX",
+  "chapter": "İleri Seviye",
+  "order": 27,
+  "summary": "Sorguları hızlandır.",
+  "content": "Index, bir sütundaki aramayı hızlandıran yapıdır (kitabın içindekiler sayfası gibi). Okuma hızlanır ama yazma işlemleri biraz yavaşlar ve ek yer kaplar. Sık filtrelenen ve JOIN yapılan sütunlara index eklemek mantıklıdır.",
+  "exampleQuery": "CREATE INDEX IX_Customers_Country\nON Customers (Country);"
+}

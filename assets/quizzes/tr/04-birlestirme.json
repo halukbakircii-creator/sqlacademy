@@ -1,0 +1,67 @@
+{
+  "id": "birlestirme",
+  "title": "Birleştirme Quiz'i",
+  "chapter": "Birleştirme",
+  "questions": [
+    {
+      "id": "birlestirme-1",
+      "text": "INNER JOIN ne döndürür?",
+      "options": [
+        "Yalnızca iki tabloda eşleşen kayıtları",
+        "Soldaki tablonun tüm kayıtlarını",
+        "Sağdaki tablonun tüm kayıtlarını",
+        "Hiçbir kaydı"
+      ],
+      "correctIndex": 0,
+      "explanation": "INNER JOIN yalnızca anahtarı eşleşen satırları getirir."
+    },
+    {
+      "id": "birlestirme-2",
+      "text": "Hiç siparişi olmayan müşterileri bulmak için hangisi uygundur?",
+      "options": [
+        "INNER JOIN ve WHERE o.OrderID IS NULL",
+        "LEFT JOIN ve WHERE o.OrderID IS NULL",
+        "UNION ve DISTINCT",
+        "CROSS JOIN"
+      ],
+      "correctIndex": 1,
+      "explanation": "LEFT JOIN eşleşmeyen sol kayıtları NULL ile getirir; IS NULL ile bunlar süzülür."
+    },
+    {
+      "id": "birlestirme-3",
+      "text": "UNION ile UNION ALL arasındaki fark nedir?",
+      "options": [
+        "İkisi de aynıdır",
+        "UNION ALL tekrarları eler, UNION korur",
+        "UNION tekrarları eler, UNION ALL korur",
+        "UNION yalnızca sayısal sütunlarda çalışır"
+      ],
+      "correctIndex": 2,
+      "explanation": "UNION tekrar eden satırları eler, UNION ALL hepsini korur."
+    },
+    {
+      "id": "birlestirme-4",
+      "text": "FULL OUTER JOIN ne döndürür?",
+      "options": [
+        "Yalnızca eşleşenleri",
+        "İki tablonun tüm kayıtlarını",
+        "Yalnızca soldaki tabloyu",
+        "Çapraz çarpımı"
+      ],
+      "correctIndex": 1,
+      "explanation": "Eşleşme olmayan taraf NULL ile doldurulur."
+    },
+    {
+      "id": "birlestirme-5",
+      "text": "UNION kullanırken sorgular için hangi koşul gerekir?",
+      "options": [
+        "Aynı tablodan olmalı",
+        "Aynı WHERE koşulunu içermeli",
+        "Aynı sıralamaya sahip olmalı",
+        "Sütun sayısı ve veri tipleri uyumlu olmalı"
+      ],
+      "correctIndex": 3,
+      "explanation": "Birleştirilen SELECT'lerin sütun sayısı eşit ve veri tipleri uyumlu olmalıdır."
+    }
+  ]
+}

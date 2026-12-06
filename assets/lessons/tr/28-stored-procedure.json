@@ -1,0 +1,9 @@
+{
+  "id": "stored-procedure",
+  "title": "Stored Procedure",
+  "chapter": "İleri Seviye",
+  "order": 28,
+  "summary": "Kayıtlı, tekrar kullanılabilir sorgular.",
+  "content": "Stored Procedure, veritabanında saklanan ve parametre alabilen SQL kod bloğudur. Tekrarlayan işleri tek yerde toplar, performansı ve güvenliği artırır. EXEC ile çalıştırılır.",
+  "exampleQuery": "CREATE PROCEDURE sp_MusterileriGetir\n    @Country NVARCHAR(50)\nAS\nBEGIN\n    SELECT * FROM Customers WHERE Country = @Country;\nEND;\nGO\nEXEC sp_MusterileriGetir @Country = 'Turkey';"
+}

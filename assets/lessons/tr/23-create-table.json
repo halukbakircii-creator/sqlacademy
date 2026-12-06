@@ -1,0 +1,9 @@
+{
+  "id": "create-table",
+  "title": "CREATE TABLE",
+  "chapter": "Tablo Yönetimi",
+  "order": 23,
+  "summary": "Yeni tablo oluştur.",
+  "content": "CREATE TABLE ile yeni tablo tanımlanır. Her sütun için ad ve veri tipi belirtilir. SQL Server'da otomatik artan sayı için IDENTITY, Türkçe karakter desteği için NVARCHAR kullanılır.",
+  "exampleQuery": "CREATE TABLE Students (\n    StudentID INT IDENTITY(1,1) PRIMARY KEY,\n    FullName NVARCHAR(100) NOT NULL,\n    BirthDate DATE\n);"
+}

@@ -1,0 +1,79 @@
+{
+  "id": "temeller",
+  "title": "Temeller Quiz'i",
+  "chapter": "Temeller",
+  "questions": [
+    {
+      "id": "temeller-1",
+      "text": "Bir tablodaki tüm sütunları getirmek için hangi karakter kullanılır?",
+      "options": [
+        "#",
+        "*",
+        "%",
+        "&"
+      ],
+      "correctIndex": 1,
+      "explanation": "SELECT * ifadesi tüm sütunları getirir."
+    },
+    {
+      "id": "temeller-2",
+      "text": "Customers tablosunda ülkesi 'Turkey' olan kayıtları filtrelemek için hangisi kullanılır?",
+      "options": [
+        "WHERE Country = 'Turkey'",
+        "FILTER Country = 'Turkey'",
+        "HAVING Country = 'Turkey'",
+        "IF Country = 'Turkey'"
+      ],
+      "correctIndex": 0,
+      "explanation": "Satır filtreleme WHERE ile yapılır. HAVING gruplanmış sonuçlar içindir."
+    },
+    {
+      "id": "temeller-3",
+      "text": "SQL Server'da ilk 5 kaydı getirmek için hangisi kullanılır?",
+      "options": [
+        "LIMIT 5",
+        "FIRST 5",
+        "TOP 5",
+        "ROWNUM <= 5"
+      ],
+      "correctIndex": 2,
+      "explanation": "SQL Server'da TOP kullanılır. LIMIT MySQL ve SQLite'a, ROWNUM Oracle'a aittir."
+    },
+    {
+      "id": "temeller-4",
+      "text": "Fiyata göre azalan sıralama yapmak için hangisi doğrudur?",
+      "options": [
+        "SORT BY Price DESC",
+        "GROUP BY Price DESC",
+        "ORDER BY Price DOWN",
+        "ORDER BY Price DESC"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sıralama ORDER BY ile yapılır; azalan sıralama için DESC yazılır."
+    },
+    {
+      "id": "temeller-5",
+      "text": "Telefon alanı boş (NULL) olan kayıtları bulmak için hangisi doğrudur?",
+      "options": [
+        "Phone = NULL",
+        "Phone == NULL",
+        "Phone IS NULL",
+        "Phone EQUALS NULL"
+      ],
+      "correctIndex": 2,
+      "explanation": "NULL kontrolü = ile değil IS NULL / IS NOT NULL ile yapılır."
+    },
+    {
+      "id": "temeller-6",
+      "text": "Adı 'A' harfi ile başlayan müşterileri bulmak için hangisi kullanılır?",
+      "options": [
+        "LIKE '%A'",
+        "LIKE 'A%'",
+        "LIKE 'A_'",
+        "LIKE '*A'"
+      ],
+      "correctIndex": 1,
+      "explanation": "% sıfır veya daha fazla karakteri temsil eder; 'A%' A ile başlayan değerleri eşleştirir."
+    }
+  ]
+}

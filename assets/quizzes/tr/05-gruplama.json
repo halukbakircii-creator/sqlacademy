@@ -1,0 +1,67 @@
+{
+  "id": "gruplama",
+  "title": "Gruplama ve Fonksiyonlar Quiz'i",
+  "chapter": "Gruplama ve Fonksiyonlar",
+  "questions": [
+    {
+      "id": "gruplama-1",
+      "text": "Bir sütunun ortalamasını hangi fonksiyon verir?",
+      "options": [
+        "SUM",
+        "AVG",
+        "MEAN",
+        "MID"
+      ],
+      "correctIndex": 1,
+      "explanation": "AVG ortalama, SUM toplam hesaplar."
+    },
+    {
+      "id": "gruplama-2",
+      "text": "Tablodaki satır sayısını hangisi verir?",
+      "options": [
+        "SUM(*)",
+        "TOTAL(*)",
+        "COUNT(*)",
+        "LENGTH(*)"
+      ],
+      "correctIndex": 2,
+      "explanation": "COUNT(*) satır sayısını döndürür."
+    },
+    {
+      "id": "gruplama-3",
+      "text": "WHERE ile HAVING arasındaki temel fark nedir?",
+      "options": [
+        "HAVING gruplamadan sonra grupları filtreler",
+        "WHERE gruplamadan sonra grupları filtreler",
+        "İkisi tamamen aynıdır",
+        "HAVING yalnızca ORDER BY ile kullanılır"
+      ],
+      "correctIndex": 0,
+      "explanation": "WHERE satırları gruplamadan önce, HAVING grupları gruplamadan sonra filtreler."
+    },
+    {
+      "id": "gruplama-4",
+      "text": "GROUP BY kullanırken SELECT listesi için hangi kural geçerlidir?",
+      "options": [
+        "Hiçbir kural yoktur",
+        "Yalnızca * kullanılabilir",
+        "Yalnızca sayılar seçilebilir",
+        "Aggregate olmayan her sütun GROUP BY'da da yer almalıdır"
+      ],
+      "correctIndex": 3,
+      "explanation": "SELECT'teki aggregate olmayan sütunlar GROUP BY listesinde bulunmak zorundadır."
+    },
+    {
+      "id": "gruplama-5",
+      "text": "Her ülkedeki müşteri sayısını veren sorgu hangisidir?",
+      "options": [
+        "SELECT Country, COUNT(*) FROM Customers ORDER BY Country",
+        "SELECT Country, COUNT(*) FROM Customers GROUP BY Country",
+        "SELECT Country, COUNT(*) FROM Customers WHERE Country",
+        "SELECT Country, COUNT(*) FROM Customers HAVING Country"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ülkeye göre sayım için GROUP BY Country gerekir."
+    }
+  ]
+}

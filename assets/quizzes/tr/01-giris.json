@@ -1,0 +1,67 @@
+{
+  "id": "giris",
+  "title": "Giriş Quiz'i",
+  "chapter": "Giriş",
+  "questions": [
+    {
+      "id": "giris-1",
+      "text": "SQL Server'ı hangi şirket geliştirir?",
+      "options": [
+        "Oracle",
+        "Microsoft",
+        "IBM",
+        "Google"
+      ],
+      "correctIndex": 1,
+      "explanation": "SQL Server, Microsoft'un ilişkisel veritabanı yönetim sistemidir."
+    },
+    {
+      "id": "giris-2",
+      "text": "SQL Server'da kullanılan SQL uzantısının adı nedir?",
+      "options": [
+        "PL/SQL",
+        "PL/pgSQL",
+        "T-SQL",
+        "N1QL"
+      ],
+      "correctIndex": 2,
+      "explanation": "T-SQL (Transact-SQL), SQL Server'ın dilidir. PL/SQL Oracle'a, PL/pgSQL PostgreSQL'e aittir."
+    },
+    {
+      "id": "giris-3",
+      "text": "SQL Server'a bağlanıp sorgu yazmak ve veritabanını yönetmek için hangi araç kullanılır?",
+      "options": [
+        "Power BI",
+        "SSMS",
+        "Docker Desktop",
+        "Postman"
+      ],
+      "correctIndex": 1,
+      "explanation": "SQL Server Management Studio (SSMS), SQL Server'ın resmi yönetim aracıdır."
+    },
+    {
+      "id": "giris-4",
+      "text": "Bir tablodaki her kaydı tekil olarak belirleyen sütuna ne denir?",
+      "options": [
+        "Yabancı anahtar",
+        "Birincil anahtar",
+        "İndeks",
+        "Görünüm"
+      ],
+      "correctIndex": 1,
+      "explanation": "Birincil anahtar (Primary Key) her satırı benzersiz biçimde tanımlar."
+    },
+    {
+      "id": "giris-5",
+      "text": "Tablolar arasındaki ilişki hangi anahtarla kurulur?",
+      "options": [
+        "Primary Key",
+        "Unique",
+        "Foreign Key",
+        "Check"
+      ],
+      "correctIndex": 2,
+      "explanation": "Yabancı anahtar (Foreign Key), bir tablodaki sütunu başka tablonun birincil anahtarına bağlar."
+    }
+  ]
+}

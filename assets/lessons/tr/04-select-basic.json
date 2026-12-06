@@ -1,0 +1,9 @@
+{
+  "id": "select-basic",
+  "title": "SELECT İfadesi",
+  "chapter": "Temeller",
+  "order": 4,
+  "summary": "Tablodan veri okumanın temel yolu.",
+  "content": "SELECT ifadesi, bir veya birden fazla tablodan veri seçmek için kullanılır. Yıldız (*) tüm sütunları getirir. İstediğin sütunları virgülle ayırarak yazabilirsin.",
+  "exampleQuery": "SELECT CustomerName, City FROM Customers;"
+}

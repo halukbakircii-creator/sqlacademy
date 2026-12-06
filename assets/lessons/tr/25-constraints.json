@@ -1,0 +1,9 @@
+{
+  "id": "constraints",
+  "title": "Kısıtlar (Constraints)",
+  "chapter": "Tablo Yönetimi",
+  "order": 25,
+  "summary": "Veri bütünlüğünü sağla.",
+  "content": "Kısıtlar tabloya girilebilecek verileri sınırlar. NOT NULL boş geçilemez demektir, UNIQUE benzersizliği, PRIMARY KEY tekil kimliği, FOREIGN KEY tablolar arası ilişkiyi, CHECK ise bir koşulu, DEFAULT varsayılan değeri zorunlu kılar.",
+  "exampleQuery": "CREATE TABLE Invoices (\n    InvoiceID INT PRIMARY KEY,\n    CustomerID INT NOT NULL,\n    Amount DECIMAL(10,2) CHECK (Amount > 0),\n    CreatedAt DATETIME DEFAULT GETDATE(),\n    FOREIGN KEY (CustomerID) REFERENCES Customers(CustomerID)\n);"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "group-by",
+  "title": "GROUP BY",
+  "chapter": "Gruplama ve Fonksiyonlar",
+  "order": 21,
+  "summary": "Kayıtları gruplayarak hesapla.",
+  "content": "GROUP BY, aynı değere sahip satırları gruplar ve her grup için aggregate fonksiyon çalıştırır. SELECT'te aggregate olmayan her sütun GROUP BY'da da yer almalıdır.",
+  "exampleQuery": "SELECT Country, COUNT(*) AS MusteriSayisi\nFROM Customers\nGROUP BY Country;"
+}

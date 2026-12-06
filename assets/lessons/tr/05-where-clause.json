@@ -1,0 +1,9 @@
+{
+  "id": "where-clause",
+  "title": "WHERE Koşulu",
+  "chapter": "Temeller",
+  "order": 5,
+  "summary": "Kayıtları şarta göre filtrele.",
+  "content": "WHERE, sorgudan dönen kayıtları belirli bir koşula göre filtreler. Metin değerleri tek tırnak içine yazılır. Karşılaştırma için =, <>, >, <, >=, <= operatörleri kullanılır.",
+  "exampleQuery": "SELECT * FROM Customers WHERE Country = 'Turkey';"
+}

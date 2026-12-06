@@ -1,0 +1,9 @@
+{
+  "id": "union",
+  "title": "UNION",
+  "chapter": "Birleştirme",
+  "order": 19,
+  "summary": "Sorgu sonuçlarını alt alta birleştir.",
+  "content": "UNION, iki SELECT sonucunu alt alta birleştirir ve tekrar eden satırları eler. Tekrarları korumak için UNION ALL kullanılır. Sorguların sütun sayısı ve veri tipleri uyumlu olmalıdır.",
+  "exampleQuery": "SELECT City FROM Customers\nUNION\nSELECT City FROM Suppliers;"
+}

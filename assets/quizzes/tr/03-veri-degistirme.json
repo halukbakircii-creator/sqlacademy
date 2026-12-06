@@ -1,0 +1,67 @@
+{
+  "id": "veri-degistirme",
+  "title": "Veri Değiştirme Quiz'i",
+  "chapter": "Veri Değiştirme",
+  "questions": [
+    {
+      "id": "veri-degistirme-1",
+      "text": "Tabloya yeni kayıt eklemek için hangisi kullanılır?",
+      "options": [
+        "ADD ROW",
+        "INSERT INTO",
+        "UPDATE INTO",
+        "CREATE ROW"
+      ],
+      "correctIndex": 1,
+      "explanation": "Yeni satır eklemek için INSERT INTO kullanılır."
+    },
+    {
+      "id": "veri-degistirme-2",
+      "text": "WHERE yazmadan çalıştırılan UPDATE ne yapar?",
+      "options": [
+        "Hiçbir kaydı değiştirmez",
+        "Yalnızca ilk kaydı günceller",
+        "Tablodaki tüm kayıtları günceller",
+        "Hata verir"
+      ],
+      "correctIndex": 2,
+      "explanation": "WHERE olmayan UPDATE tüm satırları etkiler. Bu yüzden çalıştırmadan önce dikkatli olmak gerekir."
+    },
+    {
+      "id": "veri-degistirme-3",
+      "text": "Tablodan kayıt silmek için hangisi kullanılır?",
+      "options": [
+        "DROP FROM",
+        "REMOVE FROM",
+        "ERASE",
+        "DELETE FROM"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kayıt silme DELETE FROM ile yapılır. DROP ise tabloyu veya nesneyi kaldırır."
+    },
+    {
+      "id": "veri-degistirme-4",
+      "text": "UPDATE çalıştırmadan önce hangi alışkanlık güvenlidir?",
+      "options": [
+        "Aynı WHERE ile önce bir SELECT çalıştırıp etkilenecek kayıtları görmek",
+        "Tabloyu silmek",
+        "WHERE koşulunu kaldırmak",
+        "Sunucuyu yeniden başlatmak"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aynı koşulla yapılan SELECT, kaç ve hangi kaydın etkileneceğini önceden gösterir."
+    },
+    {
+      "id": "veri-degistirme-5",
+      "text": "Bir tablodaki tüm kayıtları hızlıca boşaltan ve geri alınması zor olan komut hangisidir?",
+      "options": [
+        "DROP COLUMN",
+        "CLEAR TABLE",
+        "TRUNCATE TABLE",
+        "DELETE WHERE"
+      ],
+      "correctIndex": 2,
+      "explanation": "TRUNCATE TABLE tüm satırları hızlıca siler; tablo yapısı kalır."
+    }
+  ]
+}

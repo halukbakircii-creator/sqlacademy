@@ -1,0 +1,9 @@
+{
+  "id": "having",
+  "title": "HAVING",
+  "chapter": "Gruplama ve Fonksiyonlar",
+  "order": 22,
+  "summary": "Grupları filtrele.",
+  "content": "WHERE gruplamadan önce satırları filtreler, HAVING ise gruplamadan sonra grupları filtreler. Aggregate sonuçlarına koşul koymak için HAVING gerekir.",
+  "exampleQuery": "SELECT Country, COUNT(*) AS MusteriSayisi\nFROM Customers\nGROUP BY Country\nHAVING COUNT(*) > 5;"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "inner-join",
+  "title": "INNER JOIN",
+  "chapter": "Birleştirme",
+  "order": 16,
+  "summary": "İki tablonun eşleşen kayıtları.",
+  "content": "INNER JOIN, iki tabloda ortak anahtarı eşleşen kayıtları birleştirir. Eşleşmeyen satırlar sonuca dahil edilmez.",
+  "exampleQuery": "SELECT c.CustomerName, o.OrderID\nFROM Customers c\nINNER JOIN Orders o ON c.CustomerID = o.CustomerID;"
+}

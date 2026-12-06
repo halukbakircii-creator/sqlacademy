@@ -1,0 +1,8 @@
+{
+  "id": "temel-kavramlar",
+  "title": "Temel Kavramlar",
+  "chapter": "Giriş",
+  "order": 3,
+  "summary": "Tablo, satır, sütun ve anahtar kavramı.",
+  "content": "Veritabanı, tabloların bir araya geldiği yapıdır. Tablo satırlardan (kayıt) ve sütunlardan (alan) oluşur.\n\nBir kaydı tekil olarak belirleyen sütuna birincil anahtar (Primary Key) denir. Tablolar arasındaki ilişki ise yabancı anahtar (Foreign Key) ile kurulur.\n\nBu eğitimde Customers (müşteriler) ve Orders (siparişler) tablolarını örnek olarak kullanacağız."
+}

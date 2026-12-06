@@ -1,0 +1,8 @@
+{
+  "id": "kurulum-ssms",
+  "title": "Kurulum ve SSMS",
+  "chapter": "Giriş",
+  "order": 2,
+  "summary": "SQL Server ve yönetim aracı SSMS.",
+  "content": "SQL Server'ı denemek için ücretsiz Developer veya Express sürümünü kurabilirsin. Veritabanını yönetmek ve sorgu yazmak için SQL Server Management Studio (SSMS) kullanılır.\n\nKurulumdan sonra SSMS'i açıp sunucuna bağlanır, 'New Query' diyerek sorgu penceresi açarsın."
+}

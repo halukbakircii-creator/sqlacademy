@@ -1,0 +1,79 @@
+{
+  "id": "tablo-yonetimi",
+  "title": "Tablo Yönetimi Quiz'i",
+  "chapter": "Tablo Yönetimi",
+  "questions": [
+    {
+      "id": "tablo-yonetimi-1",
+      "text": "Yeni tablo oluşturmak için hangisi kullanılır?",
+      "options": [
+        "NEW TABLE",
+        "ADD TABLE",
+        "CREATE TABLE",
+        "MAKE TABLE"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tablo oluşturma CREATE TABLE ile yapılır."
+    },
+    {
+      "id": "tablo-yonetimi-2",
+      "text": "SQL Server'da otomatik artan sütun için hangisi kullanılır?",
+      "options": [
+        "IDENTITY",
+        "AUTO_INCREMENT",
+        "AUTOINC",
+        "COUNTER"
+      ],
+      "correctIndex": 0,
+      "explanation": "SQL Server'da IDENTITY kullanılır. AUTO_INCREMENT MySQL'e aittir."
+    },
+    {
+      "id": "tablo-yonetimi-3",
+      "text": "Unicode (Türkçe karakterler dahil) metin saklamak için hangi veri tipi uygundur?",
+      "options": [
+        "CHAR",
+        "NVARCHAR",
+        "INT",
+        "DATE"
+      ],
+      "correctIndex": 1,
+      "explanation": "NVARCHAR Unicode karakterleri destekler."
+    },
+    {
+      "id": "tablo-yonetimi-4",
+      "text": "DROP TABLE ne yapar?",
+      "options": [
+        "Yalnızca verileri siler, yapıyı bırakır",
+        "Tabloyu verileriyle birlikte kaldırır ve geri alınamaz",
+        "Tabloya sütun ekler",
+        "Tabloyu kopyalar"
+      ],
+      "correctIndex": 1,
+      "explanation": "DROP TABLE tabloyu tamamen kaldırır; dikkatli kullanılmalıdır."
+    },
+    {
+      "id": "tablo-yonetimi-5",
+      "text": "CHECK kısıtı ne işe yarar?",
+      "options": [
+        "Benzersizlik sağlar",
+        "Varsayılan değer atar",
+        "Değerin belirli bir koşulu sağlamasını zorunlu kılar",
+        "Tablolar arası ilişki kurar"
+      ],
+      "correctIndex": 2,
+      "explanation": "CHECK, girilen değerin verilen koşula uymasını zorunlu kılar (ör. Amount > 0)."
+    },
+    {
+      "id": "tablo-yonetimi-6",
+      "text": "Var olan bir tabloya yeni sütun eklemek için hangisi kullanılır?",
+      "options": [
+        "ALTER TABLE ... ADD",
+        "UPDATE TABLE ... ADD",
+        "CREATE COLUMN",
+        "INSERT COLUMN"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tablo yapısını değiştirmek için ALTER TABLE kullanılır."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "sql-server-nedir",
+  "title": "SQL Server Nedir?",
+  "chapter": "Giriş",
+  "order": 1,
+  "summary": "Microsoft'un ilişkisel veritabanı sistemi.",
+  "content": "SQL Server, Microsoft tarafından geliştirilen bir ilişkisel veritabanı yönetim sistemidir (RDBMS). Verileri tablolar halinde saklar ve bu verilerle çalışmak için SQL dilinin Microsoft'a özgü uzantısı olan T-SQL (Transact-SQL) kullanılır.\n\nKurumsal uygulamalarda, web sitelerinde ve raporlama sistemlerinde yaygın olarak kullanılır."
+}

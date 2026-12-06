@@ -1,0 +1,9 @@
+{
+  "id": "in-between",
+  "title": "IN ve BETWEEN",
+  "chapter": "Temeller",
+  "order": 11,
+  "summary": "Liste ve aralık kontrolü.",
+  "content": "IN, bir değerin verilen listede olup olmadığına bakar; birden çok OR yazmanın kısa yoludur. BETWEEN ise iki değer arasını (sınırlar dahil) kontrol eder.",
+  "exampleQuery": "SELECT * FROM Customers WHERE Country IN ('Turkey', 'Germany');\nSELECT * FROM Orders WHERE OrderDate BETWEEN '2026-01-01' AND '2026-03-31';"
+}

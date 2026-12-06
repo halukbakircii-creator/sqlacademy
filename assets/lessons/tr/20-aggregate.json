@@ -1,0 +1,9 @@
+{
+  "id": "aggregate",
+  "title": "COUNT, SUM, AVG, MIN, MAX",
+  "chapter": "Gruplama ve Fonksiyonlar",
+  "order": 20,
+  "summary": "Toplu hesaplama fonksiyonları.",
+  "content": "Aggregate fonksiyonlar birçok satırı tek değere indirger. COUNT sayar, SUM toplar, AVG ortalama alır, MIN en küçüğü, MAX en büyüğü verir.",
+  "exampleQuery": "SELECT COUNT(*) AS ToplamMusteri FROM Customers;\nSELECT AVG(Price) AS OrtalamaFiyat FROM Products;"
+}

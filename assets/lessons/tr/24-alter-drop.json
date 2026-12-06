@@ -1,0 +1,9 @@
+{
+  "id": "alter-drop",
+  "title": "ALTER ve DROP TABLE",
+  "chapter": "Tablo Yönetimi",
+  "order": 24,
+  "summary": "Tabloyu değiştir veya sil.",
+  "content": "ALTER TABLE ile mevcut tabloya sütun eklenir, değiştirilir veya silinir. DROP TABLE tabloyu içindeki verilerle birlikte tamamen kaldırır; geri alınamaz, dikkatli kullan.",
+  "exampleQuery": "ALTER TABLE Students ADD Email NVARCHAR(150);\nALTER TABLE Students DROP COLUMN Email;\nDROP TABLE Students;"
+}

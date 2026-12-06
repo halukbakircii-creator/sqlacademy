@@ -1,0 +1,9 @@
+{
+  "id": "order-by",
+  "title": "ORDER BY",
+  "chapter": "Temeller",
+  "order": 6,
+  "summary": "Sonuçları sırala.",
+  "content": "ORDER BY, sonuçları bir veya daha fazla sütuna göre sıralar. Varsayılan sıralama artandır (ASC). Azalan sıralama için DESC yazılır.",
+  "exampleQuery": "SELECT * FROM Customers ORDER BY Country ASC, CustomerName DESC;"
+}

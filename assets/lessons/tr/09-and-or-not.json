@@ -1,0 +1,9 @@
+{
+  "id": "and-or-not",
+  "title": "AND, OR, NOT",
+  "chapter": "Temeller",
+  "order": 9,
+  "summary": "Birden fazla koşulu birleştir.",
+  "content": "AND: tüm koşullar doğruysa kaydı getirir. OR: koşullardan biri doğruysa getirir. NOT: koşulu tersine çevirir. Karışık kullanımda parantez kullanmak okunabilirliği artırır.",
+  "exampleQuery": "SELECT * FROM Customers\nWHERE Country = 'Turkey' AND (City = 'Ankara' OR City = 'Izmir');"
+}
